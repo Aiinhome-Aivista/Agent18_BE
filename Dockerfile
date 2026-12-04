@@ -17,7 +17,7 @@ COPY . .
 # Expose port 3030
 EXPOSE 3066
 
-# Command to run the application
+# Command to run the application.
 CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "3066"]
 
 
